@@ -1,2 +1,2 @@
-# DSA-2.0-data-science-and-machine-learning-2
+# DSA-2.0-data-science-and-machine-learning_Capstone Project_Financial Stress
 A collaborative Data Science and Machine Learning Capstone Projects developed by our team as part of the DSA 2.0 Incubator Hub programme. The Capstone Project was conducted by Datascience and ML Group 174.This project demonstrates the practical application of data analysis, data visualization, and machine learning techniques to solve real-world problems through teamwork, innovation, and data-driven insights.
