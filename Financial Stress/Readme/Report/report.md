@@ -1127,7 +1127,7 @@ The original fitted OneHotEncoder was reused. The test matrix was aligned to the
 
 ## 16. Final Predictions, Conclusion and Recommendations
 
-### 16.1 Prediction generation and submission file
+### 16.1 Prediction generation 
 
 The selected original HistGradientBoosting model generated one positive-class probability for each of the 30,000 test records. Probabilities were retained as continuous values rather than converted into binary outcomes using the 0.30 threshold, because the project evaluation requires probability predictions.
 
