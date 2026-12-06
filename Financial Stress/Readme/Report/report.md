@@ -1,7 +1,7 @@
 
-# MOBILE MONEY-BASED EARLY DETECTION OF FINANCIAL HARDSHIP
+**FINANCIAL STESS**
 
-**DATA SCIENCE & MACHINE LEARNING PROJECT**
+**DATA SCIENCE & MACHINE LEARNING CAPSTONE PROJECT**
 
 # MOBILE MONEY-BASED EARLY DETECTION OF FINANCIAL HARDSHIP
 
@@ -11,31 +11,30 @@
 
 ---
 
-**Prepared by:** [Insert student name(s)]
+**Prepared by:** Group 174
 
-**Student ID(s):** [Insert student ID(s)]
+**Students Names:** Olubunmi Adesanmi 
+                  Kingsley Pharez Ubongabasi
 
-**Course / Programme:** [Insert course or programme]
+**Course / Programme:** [Datascience and Machine Learning]
 
-**Lecturer / Supervisor:** [Insert lecturer's name]
+**Lecturer / Supervisor:** [Mr Isreal Adeajo]
 
-**Institution:** [Insert institution]
+**Institution:** [Incubator Hub]
 
-**Group Members:** [Insert actual group members and contributions]
 
-**Submission Date:** [Insert date]
+**Submission Date:** [7th December 2026]
 
-**FINAL PROJECT REPORT**
 
 ---
 
-# FRONT MATTER
 
-## Submission Information and Project Declaration
+
+## Project Information
 
 This document presents the end-to-end analysis undertaken for the mobile money financial hardship prediction project. It records the project objective, data exploration, preparation decisions, modelling experiments, validation results, business interpretation and final test prediction workflow.
 
-### Project Information
+### Information
 
 | Item | Details |
 |---|---|
@@ -48,24 +47,6 @@ This document presents the end-to-end analysis undertaken for the mobile money f
 | Primary evaluation | Log Loss (60%) and ROC-AUC (40%) |
 | Final prediction file | `mobile_money_test_predictions.csv` |
 
-### Group Members and Contributions
-
-Complete this table with the actual names and contributions of everyone who collaborated on the project.
-
-| Member name | Student ID | Main contribution |
-|---|---|---|
-| [Insert member 1] | [Insert ID] | [Describe actual contribution] |
-| [Insert member 2] | [Insert ID] | [Describe actual contribution] |
-| [Insert member 3] | [Insert ID] | [Describe actual contribution] |
-| [Insert member 4, if applicable] | [Insert ID] | [Describe actual contribution] |
-
-### Declaration
-
-We declare that this report represents the work completed for the project and that external sources used to explain methods and algorithms are acknowledged in the references. Any use of AI assistance, shared code or external resources should be disclosed in accordance with the institution's academic integrity policy.
-
-**Student / Team Signature:** __________________________
-
-**Date:** __________________________
 
 ---
 
