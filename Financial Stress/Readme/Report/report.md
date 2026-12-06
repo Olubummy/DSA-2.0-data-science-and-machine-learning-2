@@ -3,28 +3,26 @@
 
 **DATA SCIENCE & MACHINE LEARNING CAPSTONE PROJECT**
 
-# MOBILE MONEY-BASED EARLY DETECTION OF FINANCIAL HARDSHIP
+# MOBILE MONEY-BASED EARLY DETECTION OF FINANCIAL STRESS
 
 *A machine learning approach to predicting customer liquidity stress*
 
-**Research Question:** Can mobile money transactions be used to identify early signs of financial hardship?
+**Business Question:** Can mobile money transactions be used to identify early signs of financial stress?
 
 ---
 
 **Prepared by:** Group 174
 
-**Contributors:** Olubunmi Adesanmi 
+**Contributors:** Olubunmi Adesanmi and Kingsley Pharez Ubongabasi
 
-                  Kingsley Pharez Ubongabasi
+**Course / Programme:** Datascience and Machine Learning
 
-**Course / Programme:** [Datascience and Machine Learning]
+**Lecturer / Supervisor:** Mr Isreal Adeajo
 
-**Lecturer / Supervisor:** [Mr Isreal Adeajo]
-
-**Institution:** [Incubator Hub]
+**Institution:** Incubator Hub
 
 
-**Submission Date:** [7th December 2026]
+**Submission Date:** 7th December 2026
 
 
 ---
@@ -1207,14 +1205,6 @@ Scikit-learn developers. (n.d.-f). Model evaluation: Scoring parameter, metrics 
 
 Scikit-learn developers. (n.d.-g). Probability calibration. *Scikit-learn user guide*. https://scikit-learn.org/stable/modules/calibration.html
 
-### Project data materials
 
-Training dataset, separate test dataset and accompanying data dictionary were supplied as project materials. Full source attribution, collection date, licence and sampling documentation were not included in the materials reviewed for this report. These details should be added if provided by the course or competition organiser.
-
-### Reference and reporting note
-
-Method references are cited in the relevant methodological sections. All model metrics, tables and empirical findings in this report were taken from the project analysis outputs. The chart labelled as an illustrative scaling example is explicitly identified as synthetic teaching data, not project observations.
-
----
 
 
