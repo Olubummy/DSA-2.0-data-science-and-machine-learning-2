@@ -13,7 +13,8 @@
 
 **Prepared by:** Group 174
 
-**Students Names:** Olubunmi Adesanmi 
+**Contributors:** Olubunmi Adesanmi 
+
                   Kingsley Pharez Ubongabasi
 
 **Course / Programme:** [Datascience and Machine Learning]
