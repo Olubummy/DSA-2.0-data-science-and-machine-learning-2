@@ -17,7 +17,7 @@
 
 **Course / Programme:** Datascience and Machine Learning
 
-**Lecturer / Supervisor:** Mr Isreal Adeajo
+**Lecturer / Supervisor:** Mr Isreal Odeajo
 
 **Institution:** Incubator Hub
 
