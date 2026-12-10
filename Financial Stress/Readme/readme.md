@@ -64,8 +64,8 @@ The project was designed to:
 | Project Group | Group 174 |
 | Course | Data Science and Machine Learning |
 | Institution | Incubator Hub |
-| Lecturer / Supervisor | Mr Isreal Odeajo |
-| Contributors | Olubunmi Adesanmi; Kingsley Pharez Ubongabasi,Olaniyan Damilare Samuel |
+| Lecturer / Supervisor | Mr Isreal Adeajo |
+| Contributors | Olubunmi Adesanmi; Kingsley Pharez Ubongabasi |
 | Problem Type | Supervised Binary Classification |
 | Target Variable | `liquidity_stress_next_30d` |
 | Selected Model | Original HistGradientBoostingClassifier |
@@ -561,6 +561,5 @@ Any practical application should incorporate appropriate privacy protections, fa
 
 **Project Group:** Group 174  
 **Institution:** Incubator Hub
-
 
 
