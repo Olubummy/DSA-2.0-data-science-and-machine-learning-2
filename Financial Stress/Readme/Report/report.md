@@ -121,7 +121,6 @@ The purpose of this project was to determine whether mobile money transaction pa
   - [16. Final Predictions, Conclusion and Recommendations](#16-final-predictions-conclusion-and-recommendations)
 - [References](#references)
 
-> The Word/PDF edition has fixed page numbers. Page numbers are omitted here because GitHub Markdown reflows content according to screen size.
 
 ## List of Figures
 
@@ -206,9 +205,9 @@ Financial institutions may have difficulty recognising emerging liquidity pressu
 
 **Can mobile money transaction patterns and customer information be used to identify early signs of financial hardship and predict whether a customer will experience liquidity stress within the next 30 days?**
 
-### 1.4 Proposed solution
+### 1.4  Solution
 
-The proposed solution is a supervised binary classification model trained on six months of customer-level mobile money summaries. It estimates a probability for the positive class, `liquidity_stress_next_30d = 1`. The probability can be used to prioritise customer review or supportive outreach; it should not be treated as a diagnosis or a reason for automatic adverse action.
+The solution is a supervised binary classification model trained on six months of customer-level mobile money summaries. It estimates a probability for the positive class, `liquidity_stress_next_30d = 1`. The probability can be used to prioritise customer review or supportive outreach; it should not be treated as a diagnosis or a reason for automatic adverse action.
 
 ### 1.5 Business value
 
@@ -242,12 +241,6 @@ The analysis uses a customer-level snapshot dataset with monthly transaction agg
 
 Brier Score measures mean squared error of probabilistic predictions. Average Precision summarises precision across recall increments and is useful in imbalanced classification. Precision measures the proportion of flagged customers who are positive; recall measures the proportion of positive customers detected; specificity measures the proportion of negatives correctly rejected; F1-score is the harmonic mean of precision and recall. Accuracy is reported with caution because the target is imbalanced (Fawcett, 2006; Saito & Rehmsmeier, 2015; Brier, 1950).
 
-### End-to-end workflow
-
-![Figure 1: End-to-end project workflow](assets/figures/fig01_workflow.png)
-
-*Figure 1. End-to-end project workflow, from business framing to final reporting.*
-
 ---
 
 ## 2. Data Understanding
@@ -278,9 +271,6 @@ The unit of analysis is a customer snapshot. Transaction variables are monthly a
 
 The target is known in the training dataset and withheld in the separate test dataset. The task is therefore supervised learning during development and probability prediction for unlabeled test records.
 
-### 2.4 Data provenance note
-
-*The project data and accompanying data dictionary were supplied as project materials. A full publisher, collection date, sampling frame and jurisdiction were not included in the materials reviewed for this report. These provenance details should be added if the course dataset documentation provides them.*
 
 ### 2.5 Original Feature Inventory
 
@@ -1143,12 +1133,6 @@ The selected original HistGradientBoosting model generated one positive-class pr
 | Missing submission values | 0 |
 | File size | 1,001.45 KB |
 
-![Figure 24: Test prediction range](assets/figures/fig24_test_prediction_range.png)
-
-*Figure 24. Minimum, mean and maximum of the 30,000 predicted probabilities; this is a range summary, not a frequency distribution.*
-
-The file `mobile_money_test_predictions.csv` contains `ID` and `liquidity_stress_next_30d`. It passed final checks for ID order, uniqueness, missing values, column names and valid probabilities. The platform submission and external competition score have not yet been confirmed.
-
 ### 16.2 Conclusion
 
 The project found that historical mobile money behaviour contains useful predictive information for identifying customers who may experience liquidity stress within 30 days.
@@ -1162,12 +1146,6 @@ The original HistGradientBoosting model was the strongest candidate on the valid
 - Use predicted risk to prioritise supportive review, not automatic adverse action.
 - Select operational thresholds based on the costs of missed cases, false alerts and available support capacity.
 - Monitor model drift, subgroup performance and calibration before operational deployment.
-
-### 16.4 Limitations
-
-The target is imbalanced; the engineered cash-flow variables are category-based proxies; correlated features can affect importance interpretation; validation used one random hold-out split; temporal leakage and prediction cut-off assumptions require further confirmation; test labels were unavailable; and fairness, external validation and live monitoring remain outstanding.
-
-The reported validation metrics must not be represented as the external competition score.
 
 ---
 
