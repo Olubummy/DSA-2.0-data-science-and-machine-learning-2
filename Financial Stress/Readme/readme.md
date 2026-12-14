@@ -529,9 +529,10 @@ The model should, however, be treated as a decision-support tool rather than a r
 |---|---|
 | Olubunmi Adesanmi | Project Contributor |
 | Kingsley Pharez Ubongabasi | Project Contributor |
+| Olaniyan Damilare Samuel | Project Contributor |
 
 **Institution:** Incubator Hub  
-**Lecturer / Supervisor:** Mr Isreal Adeajo
+**Lecturer / Supervisor:** Mr Isreal Odeajo
 
 ---
 
@@ -547,15 +548,6 @@ The full technical report contains the academic and technical references used th
 - Probability calibration and Brier Score.
 - Scikit-learn preprocessing and model evaluation.
 
-Refer to the detailed technical report for the complete bibliography.
-
----
-
-## 17. Responsible Use Statement
-
-The model estimates the probability of a customer experiencing liquidity stress based on historical mobile money behaviour. Its predictions should be interpreted as risk indicators rather than definitive assessments of an individual's financial condition.
-
-Any practical application should incorporate appropriate privacy protections, fairness monitoring, transparency, human review and customer safeguards.
 
 **Project Focus:** Data Science | Machine Learning | Financial Analytics | Predictive Modelling | Customer Behaviour Analysis | Early-Warning Systems
 
