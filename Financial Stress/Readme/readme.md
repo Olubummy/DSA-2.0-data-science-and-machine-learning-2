@@ -559,7 +559,7 @@ Any practical application should incorporate appropriate privacy protections, fa
 
 **Project Focus:** Data Science | Machine Learning | Financial Analytics | Predictive Modelling | Customer Behaviour Analysis | Early-Warning Systems
 
-**Project Group:** Group 174  
+**Project Group:** DataScience and ML Group 174  
 **Institution:** Incubator Hub
 
 
