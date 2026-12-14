@@ -13,7 +13,7 @@
 
 **Prepared by:** Group 174
 
-**Contributors:** Olubunmi Adesanmi and Kingsley Pharez Ubongabasi
+**Contributors:** Olubunmi Adesanmi, Kingsley Pharez Ubongabasi & Olaniyan Damilare Samuel
 
 **Course / Programme:** Datascience and Machine Learning
 
